@@ -30,3 +30,7 @@ Apply each practice within its scope. Follow the project's own release, compatib
 ## Security and evidence
 
 Use the YoungLion security review approach within authorized scope. Trace data across trust boundaries, check permissions, dependency provenance, logs and CI exposure. Use synthetic fixtures, redact sensitive data and report private findings privately. Separate verified impact from hypotheses. Record the affected path, conditions, minimal fix, regression check and remaining risk. Keep credentials and personal data out of examples.
+
+## Contributor checks
+
+Keep public signatures stable. Put measured primitive hot paths in YoungLion._native. Add a regression test per bug and update .pyi for every API change. Before PR run python setup.py build_ext --inplace and python -m pytest -q. Avoid -march=native and other host assumptions in published builds.
